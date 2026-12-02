@@ -406,7 +406,7 @@ El repositorio reúne la documentación académica y técnica generada durante e
 | <img width="90" height="90" alt="Josue Barzola" src="https://github.com/user-attachments/assets/62074141-4693-4923-8801-7d6de69c9fcf"/> | **Josue Obed Barzola Reategui** | Responsable de investigación | Gestión ambiental, desarrollo comunitario. |
 | <img width="90" height="90" alt="Marx Uscamayta" src="https://github.com/user-attachments/assets/e2899872-e7ef-4ace-a04b-82cc0d1e6e06"/> | **Marx Uscamayta Lazaro** | Diseñador | Diseño de prototipos, creatividad aplicada. |
 | <img width="90" height="90" alt="Felipe Loarte" src="https://github.com/user-attachments/assets/9ddd682e-0597-45f3-acbd-7ad4457f3cb5"/> | **Felipe Gabriel Loarte Nathals** | Encargado de documentación | Comunicación científica, redacción técnica. |
-| <img width="90" alt="Angel Galarza" src="blob:https://web.whatsapp.com/a80eb65c-12da-4bd8-a618-70953067acdd"/> | **Angel Galarza Vivanco** | Programador y modelador | Programación, análisis de datos, simulación. |
+| <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/4c16a976-e4ca-416f-be1a-5d1ce2b726bc" /> | **Angel Galarza Vivanco** | Programador y modelador | Programación, análisis de datos, simulación. |
 
 ---
 
