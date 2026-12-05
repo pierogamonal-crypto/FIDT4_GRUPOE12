@@ -266,7 +266,7 @@ ANDE-GROW busca contribuir a una producción agrícola eficiente mediante monito
 ## 📸 Fotografía del equipo
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3902948e-cee0-4c4b-ab5a-455b907d51c0" width="650" alt="Fotografía del Equipo 12" />
+  <img width="1504" height="1046" alt="image" src="https://github.com/user-attachments/assets/140f3a69-34af-436c-88df-690a121c2cce" />
 </p>
 <p align="center"><em>Figura 1. Integrantes del Equipo 12 – ANDE-GROW.</em></p>
 
