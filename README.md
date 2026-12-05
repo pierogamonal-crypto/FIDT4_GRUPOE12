@@ -18,13 +18,13 @@ Mediante **ANDE-GROW**, buscamos fortalecer la agricultura familiar frente a las
 
 ## 📌 Descripción del proyecto
 
-**ANDE-GROW** es un prototipo de invernadero inteligente basado en el Internet de las Cosas (IoT), diseñado para monitorear las condiciones ambientales y del suelo y responder ante condiciones desfavorables para los cultivos.
+**ANDE-GROW** es un prototipo de invernadero inteligente basado en el Internet de las Cosas (IoT), diseñado para monitorear las condiciones ambientales y responder ante condiciones desfavorables para los cultivos.
 
-El sistema integra sensores, un microcontrolador ESP32, mecanismos de control y una estructura de protección física. Su finalidad es reducir la vulnerabilidad frente a las bajas temperaturas y heladas, optimizar el uso del agua y contribuir a una agricultura sostenible y resiliente.
+El sistema integra sensores, un microcontrolador ESP32, mecanismos de control y una estructura de protección física. Su finalidad es reducir la vulnerabilidad frente a las bajas temperaturas y heladas, regular la temperatura interna y contribuir a una agricultura sostenible y resiliente.
 
 ## 🎯 Introducción
 
-La agricultura familiar es fundamental para la seguridad alimentaria y el desarrollo económico de las comunidades altoandinas del Perú. Sin embargo, las bajas temperaturas y heladas afectan el crecimiento de los cultivos y generan pérdidas económicas para los pequeños productores.
+La agricultura familiar es fundamental para la seguridad alimentaria y el desarrollo económico de las comunidades altoandinas del Perú. Sin embargo, las bajas temperaturas y heladas afectan el crecimiento de los cultivos y generan pérdidas exconómicas para los pequeños productores.
 
 La limitada disponibilidad de tecnologías accesibles de monitoreo dificulta la identificación temprana de condiciones desfavorables. ANDE-GROW propone integrar monitoreo y control automatizado dentro de un invernadero para facilitar la gestión ambiental y el uso eficiente de los recursos agrícolas.
 
@@ -53,11 +53,7 @@ Las heladas pueden afectar los tejidos vegetales, limitar el crecimiento y reduc
 
 ### 3. Limitado acceso a tecnologías de monitoreo
 
-Los pequeños productores no siempre disponen de herramientas accesibles para monitorear continuamente la temperatura, humedad ambiental y condiciones del suelo. Esto dificulta la detección temprana y la aplicación oportuna de medidas de protección.
-
-### 4. Uso ineficiente de los recursos hídricos
-
-El riego sin monitoreo del suelo puede generar un consumo innecesario de agua o un suministro insuficiente para los cultivos. Por ello, se requieren herramientas para gestionar eficientemente el recurso hídrico.
+Los pequeños productores no siempre disponen de herramientas accesibles para monitorear continuamente la temperatura y humedad ambiental. Esto dificulta la detección temprana y la aplicación oportuna de medidas de protección.
 
 ## 🔎 Problema integrador
 
@@ -78,18 +74,17 @@ Los pequeños productores agrícolas de las zonas altoandinas del Perú enfrenta
 
 ### Objetivo general
 
-Diseñar y desarrollar un prototipo de invernadero inteligente basado en tecnologías IoT que permita monitorear las condiciones ambientales y del suelo para contribuir a la protección de los cultivos frente a las bajas temperaturas y heladas.
+Diseñar y desarrollar un prototipo de invernadero inteligente basado en tecnologías IoT que permita monitorear las condiciones ambientales para contribuir a la protección de los cultivos frente a las bajas temperaturas y heladas.
 
 ### Objetivos específicos
 
 - Monitorear la temperatura interior y exterior del invernadero.
 - Medir la temperatura y humedad ambiental.
-- Monitorear las condiciones de humedad del suelo.
 - Integrar sensores y mecanismos de control mediante un ESP32.
 - Diseñar una estructura que contribuya a proteger los cultivos.
-- Incorporar mecanismos automatizados de regulación ambiental y riego.
+- Incorporar mecanismos automatizados de regulación térmica mediante calefacción y ventilación.
 - Facilitar la visualización de las variables mediante tecnologías IoT.
-- Promover el uso eficiente del agua y los recursos agrícolas.
+- Promover el uso eficiente de los recursos agrícolas.
 
 ## 💡 Presentación de la solución
 
@@ -97,7 +92,7 @@ Diseñar y desarrollar un prototipo de invernadero inteligente basado en tecnolo
 
 ANDE-GROW combina una estructura de protección física con un sistema electrónico de monitoreo y control automatizado. Los sensores registran las condiciones ambientales dentro y fuera del invernadero y el ESP32 procesa los datos, evalúa las condiciones y gestiona los mecanismos de control.
 
-La propuesta contempla la regulación interna, el monitoreo de la humedad del suelo y un sistema de riego automatizado, buscando reducir la intervención manual y contribuir a una producción sostenible.
+La propuesta contempla la regulación automática de la temperatura interna mediante calefacción y ventilación, buscando reducir la intervención manual y contribuir a una producción sostenible.
 
 ## ⚙️ ¿Cómo funciona ANDE-GROW?
 
@@ -105,32 +100,26 @@ La propuesta contempla la regulación interna, el monitoreo de la humedad del su
 |:---:|---|---|
 | 1 | Monitoreo exterior | Registra la temperatura fuera del invernadero. |
 | 2 | Monitoreo interior | Registra la temperatura y humedad ambiental interna. |
-| 3 | Monitoreo del suelo | Evalúa la humedad del suelo. |
-| 4 | Procesamiento | El ESP32 recibe y analiza los datos. |
-| 5 | Evaluación | Compara las mediciones con los parámetros establecidos. |
-| 6 | Control ambiental | Gestiona los mecanismos de regulación. |
-| 7 | Riego automatizado | Contempla la activación del riego según la humedad del suelo. |
-| 8 | Monitoreo IoT | Facilita la visualización de variables en una plataforma digital. |
+| 3 | Procesamiento | El ESP32 recibe y analiza los datos. |
+| 4 | Evaluación | Compara la temperatura interna con los parámetros establecidos. |
+| 5 | Calefacción | Aporta calor cuando la temperatura interna es baja. |
+| 6 | Ventilación | Favorece el enfriamiento cuando la temperatura interna es elevada. |
+| 7 | Monitoreo IoT | Facilita la visualización de variables en una plataforma digital. |
 
 ### Diagrama general de funcionamiento
 
 ```mermaid
 flowchart TD
     A[Inicio del sistema] --> B[Lectura de sensores]
-    B --> C[Temperatura interior y exterior]
-    B --> D[Humedad ambiental]
-    B --> E[Humedad del suelo]
-    C --> F[Procesamiento ESP32]
-    D --> F
-    E --> F
-    F --> G[Evaluación de condiciones]
-    G --> H[Control ambiental]
-    G --> I[Control de riego]
-    G --> J[Monitoreo IoT]
-    H --> K[Actualización de variables]
-    I --> K
-    J --> K
-    K --> B
+    B --> C[Procesamiento ESP32]
+    C --> D{Evaluación de temperatura interna}
+    D -->|Baja| E[Activar calefacción]
+    D -->|Elevada| F[Activar ventilación]
+    D -->|Adecuada| G[Mantener condiciones]
+    E --> H[Actualizar datos IoT]
+    F --> H
+    G --> H
+    H --> B
 ```
 
 ## 🔧 Componentes del sistema
@@ -141,9 +130,8 @@ flowchart TD
 | DHT22 | Medición de temperatura y humedad ambiental. |
 | DS18B20 interior | Medición de temperatura interna. |
 | DS18B20 exterior | Medición de temperatura externa. |
-| Sensor de humedad del suelo | Monitoreo de la humedad del suelo. |
-| Ventilador | Circulación del aire y regulación interna. |
-| Sistema de riego | Suministro controlado de agua. |
+| Ventilador | Circulación del aire para favorecer el enfriamiento. |
+| Calefactor | Aporte de calor cuando la temperatura interna es baja. |
 | Caja de control | Protección y organización de la electrónica. |
 | Estructura del invernadero | Protección física de los cultivos. |
 | Plataforma IoT | Visualización y seguimiento de variables. |
@@ -180,7 +168,7 @@ El diseño corresponde a un prototipo a escala orientado a evaluar la integraci�
 Comprende la adquisición de datos, el procesamiento de señales y el control de los mecanismos del prototipo.
 
 - Microcontrolador ESP32.
-- Sensores de temperatura, humedad ambiental y humedad del suelo.
+- Sensores de temperatura y humedad ambiental.
 - Actuadores, circuitos electrónicos, esquemáticos y conexiones.
 
 ### 📐 [Módulo mecánico](./Proyecto/M%C3%B3duloMec%C3%A1nico/)
@@ -231,14 +219,6 @@ Busca garantizar la seguridad alimentaria y promover una agricultura sostenible.
 
 **Contribución:** protección de cultivos, reducción potencial de pérdidas, fortalecimiento de la agricultura familiar, seguridad alimentaria y adaptación climática.
 
-### 🚰 ODS 6: Agua Limpia y Saneamiento
-
-ANDE-GROW contempla el monitoreo de la humedad del suelo y el riego automatizado para suministrar agua según las necesidades del cultivo.
-
-**Meta 6.4:** Aumentar el uso eficiente de los recursos hídricos.
-
-**Contribución:** optimización del consumo de agua, reducción de riegos innecesarios, monitoreo del suelo y gestión eficiente del recurso hídrico.
-
 ### ♻️ ODS 12: Producción y Consumo Responsables
 
 ANDE-GROW busca contribuir a una producción agrícola eficiente mediante monitoreo, protección de cultivos y automatización.
@@ -255,7 +235,7 @@ ANDE-GROW busca contribuir a una producción agrícola eficiente mediante monito
 | Dimensión | Impacto esperado |
 |---|---|
 | Social | Fortalecimiento de la agricultura familiar y seguridad alimentaria. |
-| Ambiental | Uso eficiente del agua y recursos naturales. |
+| Ambiental | Uso eficiente de los recursos naturales y adaptación climática. |
 | Económica | Reducción potencial de pérdidas agrícolas. |
 | Tecnológica | Aplicación de tecnologías IoT en el sector agrícola. |
 | Productiva | Mejora de las condiciones para el desarrollo de los cultivos. |
@@ -311,7 +291,7 @@ ANDE-GROW busca contribuir a una producción agrícola eficiente mediante monito
 
 ## 📌 Resumen final
 
-ANDE-GROW es una propuesta tecnológica del Equipo 12 de Fundamentos de Diseño 2026-2 orientada a proteger los cultivos frente a las bajas temperaturas y heladas de las zonas altoandinas del Perú. Integra diseño mecánico, electrónica, programación e IoT para monitorear las condiciones ambientales y facilitar la automatización agrícola. Busca promover la agricultura sostenible, el uso eficiente del agua y la reducción de pérdidas, contribuyendo a los ODS 2, 6 y 12.
+ANDE-GROW es una propuesta tecnológica del Equipo 12 de Fundamentos de Diseño 2026-2 orientada a proteger los cultivos frente a las bajas temperaturas y heladas de las zonas altoandinas del Perú. Integra diseño mecánico, electrónica, programación e IoT para monitorear las condiciones ambientales y facilitar la automatización agrícola. Busca promover la agricultura sostenible, el uso eficiente de los recursos y la reducción de pérdidas, contribuyendo a los ODS 2 y 12.
 
 ---
 
