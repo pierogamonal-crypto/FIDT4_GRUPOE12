@@ -20,11 +20,11 @@ Mediante el proyecto **ANDE-GROW**, buscamos contribuir al fortalecimiento de la
 
 ## 📌 Descripción del proyecto
 
-**ANDE-GROW** es un prototipo de invernadero inteligente basado en el Internet de las Cosas (IoT), diseñado para monitorear las condiciones ambientales y del suelo, así como responder ante condiciones desfavorables para el desarrollo de los cultivos.
+**ANDE-GROW** es un prototipo de invernadero inteligente basado en el Internet de las Cosas (IoT), diseñado para monitorear las condiciones ambientales y responder ante situaciones desfavorables para el desarrollo de los cultivos.
 
-El sistema integra sensores, un microcontrolador ESP32, mecanismos de control y una estructura de protección física.
+El sistema integra sensores de temperatura y humedad ambiental, un microcontrolador ESP32, mecanismos de control y una estructura de protección física.
 
-Su finalidad es reducir la vulnerabilidad de los cultivos frente a las bajas temperaturas y heladas, optimizar el uso del agua y contribuir a una agricultura más sostenible y resiliente.
+Su finalidad es reducir la vulnerabilidad de los cultivos frente a las bajas temperaturas y heladas, mediante el monitoreo ambiental y la implementación de mecanismos automatizados de regulación.
 
 ---
 
@@ -34,7 +34,7 @@ La agricultura familiar constituye una actividad fundamental para la seguridad a
 
 Asimismo, la limitada disponibilidad de tecnologías accesibles para el monitoreo ambiental dificulta la identificación temprana de condiciones desfavorables y la implementación de medidas de protección.
 
-Frente a esta situación, ANDE-GROW propone integrar un sistema de monitoreo y control automatizado dentro de un invernadero, facilitando la gestión de las condiciones ambientales y promoviendo el uso eficiente de los recursos agrícolas.
+Frente a esta situación, ANDE-GROW propone integrar un sistema de monitoreo y control automatizado dentro de un invernadero, facilitando la supervisión de las condiciones ambientales y promoviendo una agricultura más sostenible y resiliente.
 
 ---
 
@@ -47,10 +47,10 @@ Las zonas altoandinas del Perú presentan condiciones climáticas extremas que p
 Según el Anuario Estadístico del Sector Ambiente 2024 del Ministerio del Ambiente (MINAM, 2025), se registraron temperaturas mínimas de:
 
 | Localidad | Región | Temperatura mínima |
-|---|---|---:|
-| Chuapalca | Tacna | -21,5 °C |
-| Mazo Cruz | Puno | -19,4 °C |
-| Cojata | Puno | -17,5 °C |
+| --------- | ------ | -----------------: |
+| Chuapalca | Tacna  |           -21,5 °C |
+| Mazo Cruz | Puno   |           -19,4 °C |
+| Cojata    | Puno   |           -17,5 °C |
 
 Estos registros evidencian la intensidad de las bajas temperaturas que pueden presentarse en las regiones altoandinas.
 
@@ -67,15 +67,9 @@ Esta situación puede generar:
 
 ### 3. Limitado acceso a tecnologías de monitoreo
 
-Los pequeños productores no siempre disponen de herramientas tecnológicas accesibles que permitan monitorear continuamente la temperatura, la humedad ambiental y las condiciones del suelo.
+Los pequeños productores no siempre disponen de herramientas tecnológicas accesibles que permitan monitorear continuamente la temperatura y la humedad ambiental.
 
 Esto dificulta la detección temprana de condiciones desfavorables y la aplicación oportuna de medidas de protección.
-
-### 4. Uso ineficiente de los recursos hídricos
-
-El riego sin monitoreo de las condiciones del suelo puede generar un consumo innecesario de agua o un suministro insuficiente para los cultivos.
-
-Por ello, resulta necesario incorporar herramientas que faciliten una gestión más eficiente del recurso hídrico.
 
 ---
 
@@ -83,7 +77,7 @@ Por ello, resulta necesario incorporar herramientas que faciliten una gestión m
 
 Los pequeños productores agrícolas de las zonas altoandinas del Perú enfrentan pérdidas de cultivos ocasionadas por las bajas temperaturas y heladas, situación que se agrava por el limitado acceso a tecnologías de monitoreo ambiental y mecanismos automatizados de protección.
 
-Estas condiciones afectan la productividad agrícola, los ingresos familiares y la disponibilidad de alimentos. Asimismo, dificultan una gestión eficiente de los recursos utilizados durante el proceso de producción.
+Estas condiciones afectan la productividad agrícola, los ingresos familiares y la disponibilidad de alimentos.
 
 Ante esta problemática, surge la necesidad de desarrollar una solución tecnológica accesible que permita monitorear las condiciones ambientales, identificar situaciones desfavorables y facilitar la protección de los cultivos.
 
@@ -111,18 +105,17 @@ El proyecto está dirigido principalmente a:
 
 ### Objetivo general
 
-Diseñar y desarrollar un prototipo de invernadero inteligente basado en tecnologías IoT que permita monitorear las condiciones ambientales y del suelo, con el propósito de contribuir a la protección de los cultivos frente a las bajas temperaturas y heladas.
+Diseñar y desarrollar un prototipo de invernadero inteligente basado en tecnologías IoT que permita monitorear las condiciones ambientales, con el propósito de contribuir a la protección de los cultivos frente a las bajas temperaturas y heladas.
 
 ### Objetivos específicos
 
 - Monitorear la temperatura interior y exterior del invernadero.
 - Medir la temperatura y humedad ambiental.
-- Monitorear las condiciones de humedad del suelo.
 - Integrar sensores y mecanismos de control mediante un ESP32.
 - Diseñar una estructura que contribuya a proteger los cultivos.
-- Incorporar mecanismos automatizados de regulación ambiental y riego.
+- Incorporar mecanismos automatizados de regulación ambiental.
 - Facilitar la visualización de las variables monitoreadas mediante tecnologías IoT.
-- Promover el uso eficiente del agua y los recursos agrícolas.
+- Evaluar el funcionamiento de los mecanismos de protección frente a condiciones ambientales desfavorables.
 
 ---
 
@@ -134,7 +127,7 @@ ANDE-GROW propone una solución tecnológica que combina una estructura de prote
 
 El prototipo incorpora sensores que permiten registrar las condiciones ambientales dentro y fuera del invernadero. Los datos son procesados mediante un microcontrolador ESP32, encargado de evaluar las condiciones registradas y gestionar los mecanismos de control.
 
-La propuesta contempla la regulación de las condiciones internas, el monitoreo de la humedad del suelo y la implementación de un sistema de riego automatizado.
+La propuesta contempla la supervisión de la temperatura y humedad ambiental, así como la implementación de mecanismos de regulación que permitan mantener condiciones internas más favorables para el desarrollo de los cultivos.
 
 De esta manera, ANDE-GROW busca facilitar la protección de los cultivos, reducir la intervención manual y contribuir a una producción agrícola más sostenible.
 
@@ -142,54 +135,30 @@ De esta manera, ANDE-GROW busca facilitar la protección de los cultivos, reduci
 
 ## ⚙️ ¿Cómo funciona ANDE-GROW?
 
-| Etapa | Función | Descripción |
-|---|---|---|
-| 1 | Monitoreo exterior | Registra la temperatura ambiental fuera del invernadero. |
-| 2 | Monitoreo interior | Registra la temperatura y humedad ambiental dentro del invernadero. |
-| 3 | Monitoreo del suelo | Evalúa las condiciones de humedad del suelo. |
-| 4 | Procesamiento | El ESP32 recibe y analiza los datos obtenidos por los sensores. |
-| 5 | Evaluación | Compara las mediciones con los parámetros de operación establecidos. |
-| 6 | Control ambiental | Gestiona los mecanismos de regulación según las condiciones detectadas. |
-| 7 | Riego automatizado | Contempla la activación del riego cuando la humedad del suelo lo requiera. |
-| 8 | Monitoreo IoT | Facilita la visualización de las variables mediante una plataforma digital. |
-
-### Diagrama general de funcionamiento
-
-```mermaid
-flowchart TD
-    A[Inicio del sistema] --> B[Lectura de sensores]
-    B --> C[Temperatura interior y exterior]
-    B --> D[Humedad ambiental]
-    B --> E[Humedad del suelo]
-    C --> F[Procesamiento ESP32]
-    D --> F
-    E --> F
-    F --> G[Evaluación de condiciones]
-    G --> H[Control ambiental]
-    G --> I[Control de riego]
-    G --> J[Monitoreo IoT]
-    H --> K[Actualización de variables]
-    I --> K
-    J --> K
-    K --> B
-```
+| Etapa | Función              | Descripción                                                                 |
+| ----- | -------------------- | --------------------------------------------------------------------------- |
+| 1     | Monitoreo exterior   | Registra la temperatura ambiental fuera del invernadero.                    |
+| 2     | Monitoreo interior   | Registra la temperatura y humedad ambiental dentro del invernadero.         |
+| 3     | Adquisición de datos | Los sensores envían las mediciones al ESP32.                                |
+| 4     | Procesamiento        | El ESP32 recibe y procesa los datos obtenidos por los sensores.             |
+| 5     | Evaluación           | Compara las mediciones con los parámetros de operación establecidos.        |
+| 6     | Control ambiental    | Gestiona los mecanismos de regulación según las condiciones detectadas.     |
+| 7     | Monitoreo IoT        | Facilita la visualización de las variables mediante una plataforma digital. |
 
 ---
 
 ## 🔧 Componentes del sistema
 
-| Componente | Función |
-|---|---|
-| ESP32 | Procesamiento de datos, comunicación y control del sistema. |
-| DHT22 | Medición de temperatura y humedad ambiental. |
-| DS18B20 interior | Medición de temperatura dentro del invernadero. |
-| DS18B20 exterior | Medición de temperatura fuera del invernadero. |
-| Sensor de humedad del suelo | Monitoreo de las condiciones de humedad del suelo. |
-| Ventilador | Circulación del aire y regulación de las condiciones internas. |
-| Sistema de riego | Suministro controlado de agua según los requerimientos del suelo. |
-| Caja de control | Protección y organización de los componentes electrónicos. |
+| Componente                 | Función                                                                           |
+| -------------------------- | --------------------------------------------------------------------------------- |
+| ESP32                      | Procesamiento de datos, comunicación y control del sistema.                       |
+| DHT22                      | Medición de temperatura y humedad ambiental.                                      |
+| DS18B20 interior           | Medición de temperatura dentro del invernadero.                                   |
+| DS18B20 exterior           | Medición de temperatura fuera del invernadero.                                    |
+| Ventilador                 | Circulación del aire y regulación de las condiciones internas.                    |
+| Caja de control            | Protección y organización de los componentes electrónicos.                        |
 | Estructura del invernadero | Protección física de los cultivos frente a condiciones ambientales desfavorables. |
-| Plataforma IoT | Visualización y seguimiento de las variables monitoreadas. |
+| Plataforma IoT             | Visualización y seguimiento de las variables monitoreadas.                        |
 
 ---
 
@@ -197,15 +166,15 @@ flowchart TD
 
 ### Dimensiones del invernadero
 
-| Parámetro | Dimensión |
-|---|---:|
-| Largo | 50 cm |
-| Ancho | 30 cm |
-| Altura total | 40 cm |
-| Altura de las paredes | 30 cm |
-| Altura del techo | 10 cm |
-| Área de la base | 1500 cm² |
-| Área de la base en m² | 0,15 m² |
+| Parámetro             | Dimensión |
+| --------------------- | --------: |
+| Largo                 |     50 cm |
+| Ancho                 |     30 cm |
+| Altura total          |     40 cm |
+| Altura de las paredes |     30 cm |
+| Altura del techo      |     10 cm |
+| Área de la base       |  1500 cm² |
+| Área de la base en m² |   0,15 m² |
 
 ### Distribución de los componentes
 
@@ -231,8 +200,7 @@ Incluye:
 - Microcontrolador ESP32.
 - Sensores de temperatura.
 - Sensor de humedad ambiental.
-- Sensor de humedad del suelo.
-- Actuadores.
+- Ventilador y actuadores.
 - Circuitos electrónicos.
 - Esquemáticos y conexiones.
 
@@ -272,16 +240,16 @@ La documentación de cada módulo registra las versiones y mejoras desarrolladas
 
 ## 🌐 Tecnologías utilizadas
 
-| Tecnología | Aplicación |
-|---|---|
-| ESP32 | Procesamiento y comunicación inalámbrica. |
-| Arduino IDE | Desarrollo del código del microcontrolador. |
-| C/C++ | Programación del sistema electrónico. |
-| Internet de las Cosas (IoT) | Monitoreo de las variables ambientales. |
-| Onshape | Diseño mecánico y modelado tridimensional. |
-| CAD | Desarrollo de piezas, ensambles y planos. |
-| STL | Exportación de modelos tridimensionales. |
-| GitHub | Documentación y control de versiones. |
+| Tecnología                  | Aplicación                                  |
+| --------------------------- | ------------------------------------------- |
+| ESP32                       | Procesamiento y comunicación inalámbrica.   |
+| Arduino IDE                 | Desarrollo del código del microcontrolador. |
+| C/C++                       | Programación del sistema electrónico.       |
+| Internet de las Cosas (IoT) | Monitoreo de las variables ambientales.     |
+| Onshape                     | Diseño mecánico y modelado tridimensional.  |
+| CAD                         | Desarrollo de piezas, ensambles y planos.   |
+| STL                         | Exportación de modelos tridimensionales.    |
+| GitHub                      | Documentación y control de versiones.       |
 
 ---
 
@@ -308,23 +276,6 @@ ANDE-GROW contribuye a este objetivo mediante el desarrollo de una propuesta tec
 - Promoción de la seguridad alimentaria.
 - Adaptación frente a condiciones climáticas adversas.
 
-### 🚰 ODS 6: Agua Limpia y Saneamiento
-
-Este objetivo promueve la disponibilidad y gestión sostenible del agua.
-
-ANDE-GROW contempla el monitoreo de la humedad del suelo y la implementación de un sistema de riego automatizado, con la finalidad de suministrar agua según las necesidades del cultivo.
-
-**Meta relacionada:**
-
-- **Meta 6.4:** Aumentar el uso eficiente de los recursos hídricos.
-
-**Contribución del proyecto:**
-
-- Optimización del consumo de agua.
-- Reducción de riegos innecesarios.
-- Monitoreo de las condiciones del suelo.
-- Gestión eficiente del recurso hídrico.
-
 ### ♻️ ODS 12: Producción y Consumo Responsables
 
 Este objetivo promueve el uso eficiente de los recursos naturales y la reducción de pérdidas y desperdicios durante los procesos productivos.
@@ -347,14 +298,14 @@ ANDE-GROW busca contribuir a una producción agrícola más eficiente mediante e
 
 ## 📈 Impactos esperados
 
-| Dimensión | Impacto esperado |
-|---|---|
-| Social | Fortalecimiento de la agricultura familiar y la seguridad alimentaria. |
-| Ambiental | Uso eficiente del agua y de los recursos naturales. |
-| Económica | Reducción potencial de pérdidas agrícolas. |
-| Tecnológica | Aplicación de tecnologías IoT en el sector agrícola. |
-| Productiva | Mejora de las condiciones para el desarrollo de los cultivos. |
-| Educativa | Integración de conocimientos de diseño, electrónica, programación y gestión ambiental. |
+| Dimensión   | Impacto esperado                                                                       |
+| ----------- | -------------------------------------------------------------------------------------- |
+| Social      | Fortalecimiento de la agricultura familiar y la seguridad alimentaria.                 |
+| Ambiental   | Promoción de prácticas agrícolas sostenibles.                                          |
+| Económica   | Reducción potencial de pérdidas agrícolas.                                             |
+| Tecnológica | Aplicación de tecnologías IoT en el sector agrícola.                                   |
+| Productiva  | Mejora de las condiciones para el desarrollo de los cultivos.                          |
+| Educativa   | Integración de conocimientos de diseño, electrónica, programación y gestión ambiental. |
 
 ---
 
@@ -362,11 +313,11 @@ ANDE-GROW busca contribuir a una producción agrícola más eficiente mediante e
 
 El repositorio reúne la documentación académica y técnica generada durante el desarrollo de ANDE-GROW.
 
-| Carpeta | Contenido |
-|---|---|
+| Carpeta                                              | Contenido                                                                    |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [Fundamentos de diseño](./Fundamentos%20de%20diseño) | Documentación del proceso de diseño, entregables, talleres y presentaciones. |
-| [Proyecto](./Proyecto) | Desarrollo de los módulos electrónico, mecánico y software. |
-| [Recursos](./Recursos) | Material gráfico y recursos de apoyo del proyecto. |
+| [Proyecto](./Proyecto)                               | Desarrollo de los módulos electrónico, mecánico y software.                  |
+| [Recursos](./Recursos)                               | Material gráfico y recursos de apoyo del proyecto.                           |
 
 ### Documentación académica
 
@@ -388,25 +339,21 @@ El repositorio reúne la documentación académica y técnica generada durante e
 
 ## 📸 Fotografía del equipo
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/3902948e-cee0-4c4b-ab5a-455b907d51c0" width="650" alt="Fotografía del Equipo 12"/>
-</p>
+\<p align="center">   \<img src="[https://github.com/user-attachments/assets/3902948e-cee0-4c4b-ab5a-455b907d51c0](https://github.com/user-attachments/assets/3902948e-cee0-4c4b-ab5a-455b907d51c0)" width="650" alt="Fotografía del Equipo 12"/> \</p>
 
-<p align="center">
-  <em>Figura 1. Integrantes del Equipo 12 – ANDE-GROW.</em>
-</p>
+\<p align="center">   \<em>Figura 1. Integrantes del Equipo 12 – ANDE-GROW.\</em> \</p>
 
 ---
 
 ## 👥 Integrantes del equipo
 
-| Foto | Nombre | Carrera | Rol | Intereses |
-|---|---|---|---|---|
-| <img width="90" height="90" alt="Piero Gamonal" src="https://github.com/user-attachments/assets/a769fb77-1360-47f0-8adf-1f29caf976d9"/> | **Gamonal Castro Piero Alexander** | Ingeniería Informática | Líder del equipo | Innovación social, tecnología IoT. |
-| <img width="90" height="90" alt="Josue Barzola" src="https://github.com/user-attachments/assets/62074141-4693-4923-8801-7d6de69c9fcf"/> | **Josue Obed Barzola Reategui** | Ingeniería Informática | Responsable de investigación | Gestión ambiental, desarrollo comunitario. |
-| <img width="90" height="90" alt="Marx Uscamayta" src="https://github.com/user-attachments/assets/e2899872-e7ef-4ace-a04b-82cc0d1e6e06"/> | **Marx Uscamayta Lazaro** | Ingeniería Informática | Diseñador | Diseño de prototipos, creatividad aplicada. |
-| <img width="90" height="90" alt="Felipe Loarte" src="https://github.com/user-attachments/assets/9ddd682e-0597-45f3-acbd-7ad4457f3cb5"/> | **Felipe Gabriel Loarte Nathals** | Ingeniería Ambiental | Encargado de documentación | Comunicación científica, redacción técnica. |
-| <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/4c16a976-e4ca-416f-be1a-5d1ce2b726bc" /> | **Angel Galarza Vivanco** | Ingeniería Industrial | Programador y modelador | Programación, análisis de datos, simulación. |
+| Foto                                                                                                                                                                                                                         | Nombre                             | Carrera                | Rol                          | Intereses                                    |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | ---------------------- | ---------------------------- | -------------------------------------------- |
+| \<img width="90" height="90" alt="Piero Gamonal" src="[https://github.com/user-attachments/assets/a769fb77-1360-47f0-8adf-1f29caf976d9](https://github.com/user-attachments/assets/a769fb77-1360-47f0-8adf-1f29caf976d9)"/>  | **Gamonal Castro Piero Alexander** | Ingeniería Informática | Líder del equipo             | Innovación social, tecnología IoT.           |
+| \<img width="90" height="90" alt="Josue Barzola" src="[https://github.com/user-attachments/assets/62074141-4693-4923-8801-7d6de69c9fcf](https://github.com/user-attachments/assets/62074141-4693-4923-8801-7d6de69c9fcf)"/>  | **Josue Obed Barzola Reategui**    | Ingeniería Informática | Responsable de investigación | Gestión ambiental, desarrollo comunitario.   |
+| \<img width="90" height="90" alt="Marx Uscamayta" src="[https://github.com/user-attachments/assets/e2899872-e7ef-4ace-a04b-82cc0d1e6e06](https://github.com/user-attachments/assets/e2899872-e7ef-4ace-a04b-82cc0d1e6e06)"/> | **Marx Uscamayta Lazaro**          | Ingeniería Informática | Diseñador                    | Diseño de prototipos, creatividad aplicada.  |
+| \<img width="90" height="90" alt="Felipe Loarte" src="[https://github.com/user-attachments/assets/9ddd682e-0597-45f3-acbd-7ad4457f3cb5](https://github.com/user-attachments/assets/9ddd682e-0597-45f3-acbd-7ad4457f3cb5)"/>  | **Felipe Gabriel Loarte Nathals**  | Ingeniería Ambiental   | Encargado de documentación   | Comunicación científica, redacción técnica.  |
+| \<img width="90" height="90" alt="Angel Galarza" src="[https://github.com/user-attachments/assets/4c16a976-e4ca-416f-be1a-5d1ce2b726bc](https://github.com/user-attachments/assets/4c16a976-e4ca-416f-be1a-5d1ce2b726bc)"/>  | **Angel Galarza Vivanco**          | Ingeniería Industrial  | Programador y modelador      | Programación, análisis de datos, simulación. |
 
 ---
 
@@ -426,19 +373,19 @@ El repositorio reúne la documentación académica y técnica generada durante e
 
 ANDE-GROW es una propuesta tecnológica desarrollada por el Equipo 12 del curso Fundamentos de Diseño 2026-2, orientada a contribuir a la protección de los cultivos frente a las bajas temperaturas y heladas en las zonas altoandinas del Perú.
 
-El proyecto integra el diseño mecánico, la electrónica, la programación y las tecnologías IoT para monitorear las condiciones ambientales y facilitar la automatización de procesos agrícolas.
+El proyecto integra el diseño mecánico, la electrónica, la programación y las tecnologías IoT para monitorear las condiciones ambientales y facilitar la automatización de mecanismos de regulación.
 
-Asimismo, busca promover la agricultura sostenible, el uso eficiente del agua y la reducción de pérdidas agrícolas, contribuyendo a los ODS 2, 6 y 12.
+Asimismo, busca promover la agricultura sostenible y la reducción de pérdidas agrícolas, contribuyendo principalmente a los ODS 2 y 12.
 
 ---
 
-<p align="center">
-  <strong>🌱 ANDE-GROW</strong><br>
-  Tecnología para una agricultura sostenible y resiliente.
-</p>
+\<p align="center">
+&#x20; \<strong>🌱 ANDE-GROW\</strong>\<br>
+&#x20; Tecnología para una agricultura sostenible y resiliente.
+\</p>
 
-<p align="center">
-  Universidad Peruana Cayetano Heredia<br>
-  Fundamentos de Diseño – Equipo 12<br>
-  2026-2
-</p>
+\<p align="center">
+&#x20; Universidad Peruana Cayetano Heredia\<br>
+&#x20; Fundamentos de Diseño – Equipo 12\<br>
+&#x20; 2026-2
+\</p>
